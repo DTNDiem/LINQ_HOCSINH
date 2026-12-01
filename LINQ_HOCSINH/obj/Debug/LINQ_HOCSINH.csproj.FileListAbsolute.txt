@@ -1,0 +1,7 @@
+C:\Users\Administrator\source\repos\ConsoleApp1\LINQ_HOCSINH\bin\Debug\LINQ_HOCSINH.exe.config
+C:\Users\Administrator\source\repos\ConsoleApp1\LINQ_HOCSINH\bin\Debug\LINQ_HOCSINH.exe
+C:\Users\Administrator\source\repos\ConsoleApp1\LINQ_HOCSINH\bin\Debug\LINQ_HOCSINH.pdb
+C:\Users\Administrator\source\repos\ConsoleApp1\LINQ_HOCSINH\obj\Debug\LINQ_HOCSINH.csproj.AssemblyReference.cache
+C:\Users\Administrator\source\repos\ConsoleApp1\LINQ_HOCSINH\obj\Debug\LINQ_HOCSINH.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\source\repos\ConsoleApp1\LINQ_HOCSINH\obj\Debug\LINQ_HOCSINH.exe
+C:\Users\Administrator\source\repos\ConsoleApp1\LINQ_HOCSINH\obj\Debug\LINQ_HOCSINH.pdb
